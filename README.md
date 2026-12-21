@@ -23,3 +23,4 @@ Sur GitHub : créer un dépôt public, ajouter les 3 fichiers à la racine, puis
 
 ## Confidentialité
 Les photos restent dans le navigateur. Les cartes partagées mettent leur texte dans l'URL, qui peut être visible par les destinataires et services de partage.
+Bergie Magic v1.0 - Première publication
