@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<rect width="512" height="512" rx="112" fill="#15101e"/>
+<circle cx="256" cy="245" r="193" fill="#38243b" stroke="#e6b85f" stroke-width="13"/>
+<path d="M256 90l32 111 111 32-111 32-32 111-32-111-111-32 111-32z" fill="#f8d88c"/>
+<text x="256" y="452" fill="#f8d88c" text-anchor="middle" font-family="Arial,sans-serif" font-size="54" font-weight="bold">BERGIE</text>
+</svg>
