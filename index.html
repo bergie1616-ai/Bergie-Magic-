@@ -20,5 +20,16 @@
 <script src="upgrade-v29.js"></script>
 <script src="upgrade-v30.js"></script>
 <script src="upgrade-v31.js"></script>
+<!-- Cloudflare Web Analytics : statistiques des visites, hors liens de cartes personnalisées. -->
+<script>
+if (!new URLSearchParams(window.location.search).has('carte')) {
+  const beacon = document.createElement('script');
+  beacon.type = 'module';
+  beacon.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+  beacon.setAttribute('data-cf-beacon', JSON.stringify({token: '26dcb42acec44d5d89ce260abd461c6b'}));
+  document.body.appendChild(beacon);
+}
+</script>
+<!-- End Cloudflare Web Analytics -->
 </body>
 </html></body></html>
