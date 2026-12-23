@@ -132,7 +132,7 @@
         .then(() => {
           const status = $("videoStatus");
           if (status &&
-              status.textContent.includes("Vidéo créée")) {
+              (status.textContent.includes("Vidéo créée") || status.textContent.includes("Video created"))) {
             status.textContent =
               "Vidéo créée et ajoutée à Mes créations !";
           }

@@ -2,7 +2,7 @@
 (() => {
   'use strict';
   const $ = id => document.getElementById(id);
-  const version = '1.5';
+  const version = '3.2';
   const footer = document.querySelector('footer');
   if (footer) footer.innerHTML = footer.innerHTML.replace(/Bergie Magic v1\.4/, 'Bergie Magic v' + version);
   document.title = 'Bergie Magic v' + version;

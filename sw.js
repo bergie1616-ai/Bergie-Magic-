@@ -1,5 +1,5 @@
-const CACHE='bergie-magic-v1.4';
-const FILES=['./','./index.html','./style.css','./app.js','./manifest.webmanifest','./icon.svg'];
+const CACHE='bergie-magic-v3.2';
+const FILES=['./','./index.html','./style.css','./app.js','./i18n-v32.js','./manifest.webmanifest','./icon.svg','./upgrade-v15.js','./upgrade-v16.js','./upgrade-v17.js','./upgrade-v18.js','./upgrade-v19.js','./upgrade-v20.js','./upgrade-v21.js','./upgrade-v22.js','./upgrade-v23.js','./upgrade-v24.js','./upgrade-v25.js','./upgrade-v26.js','./upgrade-v27.js','./upgrade-v28.js','./upgrade-v29.js','./upgrade-v30.js','./upgrade-v31.js','./upgrade-v15.css','./upgrade-v16.css'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('bergie-magic-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',event=>{const req=event.request;if(req.method!=='GET'||new URL(req.url).origin!==self.location.origin)return;event.respondWith(fetch(req,{cache:'no-cache'}).then(res=>{if(res.ok){const copy=res.clone();event.waitUntil(caches.open(CACHE).then(c=>c.put(req,copy)))}return res}).catch(()=>caches.match(req)))});
